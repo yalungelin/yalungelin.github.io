@@ -238,3 +238,6 @@ EOF
 # 检查配置，通过后平滑重载 SSH
 /usr/sbin/sshd -t && systemctl reload ssh.service
 ```
+
+使用 SSH 公钥认证连接服务器的命令：
+```ssh -i 私钥文件路径 用户名@服务器IP```

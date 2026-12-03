@@ -267,7 +267,9 @@ EOF
 
 # 检查配置，通过后平滑重载 SSH
 /usr/sbin/sshd -t &amp;&amp; systemctl reload ssh.service
-</code></pre></div>
+</code></pre>
+<p>使用 SSH 公钥认证连接服务器的命令：<br>
+<code class="notranslate">ssh -i 私钥文件路径 用户名@服务器IP</code></p></div>
 <div style="font-size:small;margin-top:8px;float:right;"></div>
 
 <button class="btn btn-block" type="button" onclick="openComments()" id="cmButton">评论</button>
